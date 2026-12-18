@@ -1,0 +1,1040 @@
+{
+  "captured": "2026-10-18",
+  "formulae": {
+    "abseil": {
+      "versions": [
+        "20260817.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "ada-url": {
+      "versions": [
+        "4.0.0_1"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "brotli": {
+      "versions": [
+        "1.2.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "bun": {
+      "versions": [
+        "1.3.11"
+      ],
+      "installed_on_request": true,
+      "tap": "oven-sh/bun"
+    },
+    "c-ares": {
+      "versions": [
+        "1.34.8"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "ca-certificates": {
+      "versions": [
+        "2026-08-13",
+        "2026-09-25"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "cloudflared": {
+      "versions": [
+        "2026.3.0"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "cocoapods": {
+      "versions": [
+        "1.16.2_2"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "colima": {
+      "versions": [
+        "0.10.3"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "dav1d": {
+      "versions": [
+        "1.5.3"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "docker": {
+      "versions": [
+        "29.3.1"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "docker-buildx": {
+      "versions": [
+        "0.38.0"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "docker-completion": {
+      "versions": [
+        "29.3.1"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "docker-compose": {
+      "versions": [
+        "5.6.0"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "docker-credential-helper": {
+      "versions": [
+        "0.9.10"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "ffmpeg": {
+      "versions": [
+        "8.1_1"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "fmt": {
+      "versions": [
+        "12.2.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "gettext": {
+      "versions": [
+        "1.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "gh": {
+      "versions": [
+        "2.89.0"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "go": {
+      "versions": [
+        "1.26.1"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "gogcli": {
+      "versions": [
+        "0.12.0"
+      ],
+      "installed_on_request": true,
+      "tap": "openclaw/tap"
+    },
+    "hdrhistogram_c": {
+      "versions": [
+        "0.11.10",
+        "0.12.1"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "highway": {
+      "versions": [
+        "1.4.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "icu4c@78": {
+      "versions": [
+        "78.3"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "krb5": {
+      "versions": [
+        "1.22.2"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "lame": {
+      "versions": [
+        "3.100"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "libevent": {
+      "versions": [
+        "2.1.12_1"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "libffi": {
+      "versions": [
+        "3.8.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "libnghttp2": {
+      "versions": [
+        "1.70.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "libnghttp3": {
+      "versions": [
+        "1.18.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "libngtcp2": {
+      "versions": [
+        "1.25.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "libpq": {
+      "versions": [
+        "18.3"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "libunistring": {
+      "versions": [
+        "1.4.2"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "libuv": {
+      "versions": [
+        "1.52.1",
+        "1.53.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "libvmaf": {
+      "versions": [
+        "3.1.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "libvpx": {
+      "versions": [
+        "1.16.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "libyaml": {
+      "versions": [
+        "0.2.5"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "lima": {
+      "versions": [
+        "2.2.1"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "llhttp": {
+      "versions": [
+        "9.4.3"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "lpeg": {
+      "versions": [
+        "1.1.0_2"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "luajit": {
+      "versions": [
+        "2.1.1774896198"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "luv": {
+      "versions": [
+        "1.52.1-0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "lz4": {
+      "versions": [
+        "1.10.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "mas": {
+      "versions": [
+        "6.0.1"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "merve": {
+      "versions": [
+        "1.2.2_4"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "mole": {
+      "versions": [
+        "1.33.0"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "nbytes": {
+      "versions": [
+        "0.1.4"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "ncurses": {
+      "versions": [
+        "6.6"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "neovim": {
+      "versions": [
+        "0.12.0"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "node": {
+      "versions": [
+        "26.12.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "node@20": {
+      "versions": [
+        "20.20.2"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "node@24": {
+      "versions": [
+        "24.14.1_1"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "opencode": {
+      "versions": [
+        "2.0.30"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "openssl@3": {
+      "versions": [
+        "3.6.3"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "openssl@4": {
+      "versions": [
+        "4.0.3"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "opus": {
+      "versions": [
+        "1.6.1"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "pcre2": {
+      "versions": [
+        "10.49"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "peekaboo": {
+      "versions": [
+        "4.2.2"
+      ],
+      "installed_on_request": true,
+      "tap": "steipete/tap"
+    },
+    "portless": {
+      "versions": [
+        "0.15.8"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "readline": {
+      "versions": [
+        "8.3.3",
+        "8.3.6"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "render": {
+      "versions": [
+        "2.15.1"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "ripgrep": {
+      "versions": [
+        "15.2.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "ruby": {
+      "versions": [
+        "4.0.2"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "sdl2": {
+      "versions": [
+        "2.32.10"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "simdjson": {
+      "versions": [
+        "4.6.4",
+        "4.6.6",
+        "4.6.7",
+        "5.0.5"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "simdutf": {
+      "versions": [
+        "9.3.2"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "sqlite": {
+      "versions": [
+        "3.53.4",
+        "3.54.1"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "stow": {
+      "versions": [
+        "2.4.1"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "supabase": {
+      "versions": [
+        "2.121.0"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "svt-av1": {
+      "versions": [
+        "4.1.0"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "tailscale": {
+      "versions": [
+        "1.96.4"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "tmux": {
+      "versions": [
+        "3.6a"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "tree-sitter": {
+      "versions": [
+        "0.26.8"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "unibilium": {
+      "versions": [
+        "2.1.2"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "utf8proc": {
+      "versions": [
+        "2.11.3"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "uv": {
+      "versions": [
+        "0.12.5"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "uvwasi": {
+      "versions": [
+        "0.0.23"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "x264": {
+      "versions": [
+        "r3222"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "x265": {
+      "versions": [
+        "4.2"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "xz": {
+      "versions": [
+        "5.8.3",
+        "5.8.4"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    },
+    "zsh-completions": {
+      "versions": [
+        "0.36.0"
+      ],
+      "installed_on_request": true,
+      "tap": "homebrew/core"
+    },
+    "zstd": {
+      "versions": [
+        "1.5.7_1"
+      ],
+      "installed_on_request": false,
+      "tap": "homebrew/core"
+    }
+  },
+  "casks": [
+    {
+      "name": "chatgpt",
+      "installed": "26.924.51851"
+    },
+    {
+      "name": "claude",
+      "installed": "2.31226.1,8576520051724193e9f74fc538f9ce8125e9ddd2"
+    },
+    {
+      "name": "claude-code",
+      "installed": "2.1.287"
+    },
+    {
+      "name": "coderabbit",
+      "installed": "0.4.0"
+    },
+    {
+      "name": "codex",
+      "installed": "0.159.0"
+    },
+    {
+      "name": "expo-orbit",
+      "installed": "2.5.0"
+    },
+    {
+      "name": "figma",
+      "installed": "126.2.10"
+    },
+    {
+      "name": "helium-browser",
+      "installed": "0.14.9.1"
+    },
+    {
+      "name": "httpie-desktop",
+      "installed": "2025.2.0"
+    },
+    {
+      "name": "linear",
+      "installed": "1.28.13,260318pho1bttxr"
+    },
+    {
+      "name": "ngrok",
+      "installed": "3.37.3,5mfSNpNhBZC,a"
+    },
+    {
+      "name": "obsidian",
+      "installed": "1.12.7"
+    },
+    {
+      "name": "opencode-desktop",
+      "installed": "1.18.35"
+    },
+    {
+      "name": "spotify",
+      "installed": "1.2.86.502"
+    },
+    {
+      "name": "superwhisper",
+      "installed": "2.13.2"
+    },
+    {
+      "name": "t3-code@nightly",
+      "installed": "0.0.41-nightly.20260911.1533"
+    },
+    {
+      "name": "tailscale-app",
+      "installed": "1.98.5"
+    },
+    {
+      "name": "whatsapp",
+      "installed": "2.26.21.19"
+    },
+    {
+      "name": "zed",
+      "installed": "0.230.1"
+    }
+  ],
+  "taps": [
+    "anomalyco/tap",
+    "asmvik/formulae",
+    "cmacrae/formulae",
+    "hashicorp/tap",
+    "homebrew/bundle",
+    "homebrew/services",
+    "ngrok/ngrok",
+    "nikitabobko/tap",
+    "openclaw/tap",
+    "oven-sh/bun",
+    "render-oss/render",
+    "steipete/tap",
+    "supabase/tap",
+    "withgraphite/tap"
+  ],
+  "global_npm": {
+    "@opencode-ai/browser-control": "0.8.3",
+    "npm": "11.20.0",
+    "open-computer-use": "0.3.6",
+    "react-devtools": "6.1.0",
+    "turbo": "2.5.8"
+  },
+  "uv_tools": [
+    "browser-harness v0.1.9",
+    "- browser-harness"
+  ],
+  "rust_toolchains": [
+    "stable-aarch64-apple-darwin (active, default)"
+  ],
+  "applications": [
+    {
+      "name": "Agent23 Dev.app",
+      "version": "0.1.2",
+      "bundle_id": "app.bizdex.agent23.dev",
+      "brew_managed": false
+    },
+    {
+      "name": "ChatGPT.app",
+      "version": "26.1013.31256",
+      "bundle_id": "com.openai.codex",
+      "brew_managed": true
+    },
+    {
+      "name": "Claude.app",
+      "version": "2.31226.1",
+      "bundle_id": "com.anthropic.claudefordesktop",
+      "brew_managed": true
+    },
+    {
+      "name": "Earlybird.app",
+      "version": "0.0.13-nightly.1019.g792eb043c1da",
+      "bundle_id": "app.bizdex.agent23",
+      "brew_managed": false
+    },
+    {
+      "name": "Expo Orbit.app",
+      "version": "2.8.1",
+      "bundle_id": "dev.expo.orbit",
+      "brew_managed": true
+    },
+    {
+      "name": "Figma.app",
+      "version": "126.10.10",
+      "bundle_id": "com.figma.Desktop",
+      "brew_managed": true
+    },
+    {
+      "name": "GarageBand.app",
+      "version": "10.4.14",
+      "bundle_id": "com.apple.garageband10",
+      "brew_managed": false
+    },
+    {
+      "name": "Helium.app",
+      "version": "0.19.4.1",
+      "bundle_id": "net.imput.helium",
+      "brew_managed": true
+    },
+    {
+      "name": "HTTPie.app",
+      "version": "2025.2.0",
+      "bundle_id": "io.httpie.desktop",
+      "brew_managed": true
+    },
+    {
+      "name": "Linear.app",
+      "version": "1.32.4",
+      "bundle_id": "com.linear",
+      "brew_managed": true
+    },
+    {
+      "name": "Obsidian.app",
+      "version": "1.12.7",
+      "bundle_id": "md.obsidian",
+      "brew_managed": true
+    },
+    {
+      "name": "OpenCode.app",
+      "version": "2.0.32",
+      "bundle_id": "ai.opencode.desktop",
+      "brew_managed": true
+    },
+    {
+      "name": "Safari.app",
+      "version": "27.0.1",
+      "bundle_id": "com.apple.Safari",
+      "brew_managed": false
+    },
+    {
+      "name": "Screen Charm.app",
+      "version": "1.11.4",
+      "bundle_id": "com.screenCharm.app",
+      "brew_managed": false
+    },
+    {
+      "name": "Spotify.app",
+      "version": "1.3.5.3058",
+      "bundle_id": "com.spotify.client",
+      "brew_managed": true
+    },
+    {
+      "name": "Static.app",
+      "version": "1.9",
+      "bundle_id": "com.maxonary.static",
+      "brew_managed": false
+    },
+    {
+      "name": "superwhisper.app",
+      "version": "2.18.1",
+      "bundle_id": "com.superduper.superwhisper",
+      "brew_managed": true
+    },
+    {
+      "name": "T3 Code (Nightly).app",
+      "version": "0.0.41-nightly.20260914.1707",
+      "bundle_id": "com.t3tools.t3code",
+      "brew_managed": true
+    },
+    {
+      "name": "Tailscale.app",
+      "version": "1.104.1",
+      "bundle_id": "io.tailscale.ipn.macsys",
+      "brew_managed": true
+    },
+    {
+      "name": "WhatsApp.app",
+      "version": "26.41.28",
+      "bundle_id": "net.whatsapp.WhatsApp",
+      "brew_managed": true
+    },
+    {
+      "name": "Xcode.app",
+      "version": "27.1",
+      "bundle_id": "com.apple.dt.Xcode",
+      "brew_managed": false
+    },
+    {
+      "name": "Zed.app",
+      "version": "1.24.2",
+      "bundle_id": "dev.zed.Zed",
+      "brew_managed": true
+    }
+  ],
+  "agent_skill_sources": {
+    "vercel-composition-patterns": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/composition-patterns/SKILL.md"
+    },
+    "vercel-react-best-practices": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/react-best-practices/SKILL.md"
+    },
+    "vercel-react-native-skills": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/react-native-skills/SKILL.md"
+    },
+    "web-design-guidelines": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/web-design-guidelines/SKILL.md"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/find-skills/SKILL.md"
+    },
+    "next-best-practices": {
+      "source": "vercel-labs/next-skills",
+      "sourceType": "github",
+      "skillPath": "skills/next-best-practices/SKILL.md"
+    },
+    "review-logging-patterns": {
+      "source": "evlog.dev",
+      "sourceType": "well-known"
+    },
+    "build-audit-logs": {
+      "source": "evlog.dev",
+      "sourceType": "well-known"
+    },
+    "analyze-logs": {
+      "source": "evlog.dev",
+      "sourceType": "well-known"
+    },
+    "ai-sdk": {
+      "source": "vercel/ai",
+      "sourceType": "github",
+      "skillPath": "skills/use-ai-sdk/SKILL.md"
+    },
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "skillPath": "skills/frontend-design/SKILL.md"
+    },
+    "posthog-instrumentation": {
+      "source": "posthog/posthog-for-claude",
+      "sourceType": "github",
+      "skillPath": "skills/posthog-instrumentation/SKILL.md"
+    },
+    "transitions-dev": {
+      "source": "Jakubantalik/transitions.dev",
+      "sourceType": "github",
+      "skillPath": "skills/transitions-dev/SKILL.md"
+    },
+    "transitions-polish": {
+      "source": "Jakubantalik/transitions.dev",
+      "sourceType": "github",
+      "skillPath": "skills/transitions-polish/SKILL.md"
+    },
+    "ask-matt": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/ask-matt/SKILL.md"
+    },
+    "code-review": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/code-review/SKILL.md"
+    },
+    "codebase-design": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/codebase-design/SKILL.md"
+    },
+    "diagnosing-bugs": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md"
+    },
+    "domain-modeling": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/domain-modeling/SKILL.md"
+    },
+    "grill-me": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/grill-me/SKILL.md"
+    },
+    "grill-with-docs": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/grill-with-docs/SKILL.md"
+    },
+    "grilling": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/grilling/SKILL.md"
+    },
+    "handoff": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/handoff/SKILL.md"
+    },
+    "implement": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/implement/SKILL.md"
+    },
+    "improve-codebase-architecture": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md"
+    },
+    "prototype": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/prototype/SKILL.md"
+    },
+    "research": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/research/SKILL.md"
+    },
+    "resolving-merge-conflicts": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/resolving-merge-conflicts/SKILL.md"
+    },
+    "setup-matt-pocock-skills": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md"
+    },
+    "tdd": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/tdd/SKILL.md"
+    },
+    "teach": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/teach/SKILL.md"
+    },
+    "to-questionnaire": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/to-questionnaire/SKILL.md"
+    },
+    "to-spec": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/to-spec/SKILL.md"
+    },
+    "to-tickets": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/to-tickets/SKILL.md"
+    },
+    "triage": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/triage/SKILL.md"
+    },
+    "wait-what": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/wait-what/SKILL.md"
+    },
+    "wayfinder": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/wayfinder/SKILL.md"
+    },
+    "wizard": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/wizard/SKILL.md"
+    },
+    "writing-for-agents": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/writing-for-agents/SKILL.md"
+    },
+    "supabase": {
+      "source": "supabase/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/supabase/SKILL.md"
+    },
+    "supabase-postgres-best-practices": {
+      "source": "supabase/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/supabase-postgres-best-practices/SKILL.md"
+    }
+  },
+  "unregistered_local_skills": [
+    "browser-control",
+    "browser-harness",
+    "browser-use",
+    "mac-mini-hosting"
+  ]
+}

@@ -1,30 +1,44 @@
-#!/usr/bin/env zsh
+#!/bin/zsh
+set -euo pipefail
 
-STOW_FOLDERS="git,zsh"
-DOTFILES=$HOME/.dotfiles
+DOTFILES=${0:A:h}
+if (( $# )); then
+  print -u2 'Run ./install with no arguments.'
+  exit 1
+fi
 
-pushd $HOME
-if ! which zimfw > /dev/null; then
-  echo "Installing zimfw"
-  rm -rf .z*
-  curl -fsSL https://raw.githubusercontent.com/zimfw/install/master/install.zsh | zsh
-  zimfw install
-  rm -rf .zimrc .zshrc .zlogin .*.zwc
-fi;
-popd
+# Use an existing installation even if this fresh shell has no Brew PATH yet.
+if ! command -v brew >/dev/null; then
+  if [[ -x /opt/homebrew/bin/brew ]]; then
+    eval "$(/opt/homebrew/bin/brew shellenv)"
+  elif [[ -x /usr/local/bin/brew ]]; then
+    eval "$(/usr/local/bin/brew shellenv)"
+  else
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+    if [[ -x /opt/homebrew/bin/brew ]]; then
+      eval "$(/opt/homebrew/bin/brew shellenv)"
+    else
+      eval "$(/usr/local/bin/brew shellenv)"
+    fi
+  fi
+fi
+eval "$(brew shellenv)"
 
-pushd $DOTFILES
-if ! which brew > /dev/null; then
-  echo "Installing homebrew"
-  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-  eval "$(/opt/homebrew/bin/brew shellenv)"
-  brew update
-  brew bundle --no-lock
-fi;
+# Get the shell/configs ready before larger downloads or App Store sign-in.
+# Never prune unrelated packages as a side effect of restoring this manifest.
+export HOMEBREW_NO_AUTOREMOVE=1
+brew install stow
+python3 -B "$DOTFILES/scripts/stow-configs.py" --repo "$DOTFILES"
 
-for folder in $(echo $STOW_FOLDERS | sed "s/,/ /g")
-do
-  echo "Creating symlink for $folder"
-  stow $folder
-done
-popd
+ZIM_HOME=${ZIM_HOME:-$HOME/.zim}
+if [[ ! -f "$ZIM_HOME/zimfw.zsh" ]]; then
+  mkdir -p "$ZIM_HOME"
+  curl -fsSL https://github.com/zimfw/zimfw/releases/latest/download/zimfw.zsh \
+    -o "$ZIM_HOME/zimfw.zsh"
+fi
+# `install` adds missing modules; it does not update existing ones like `update`.
+zsh "$ZIM_HOME/zimfw.zsh" install
+
+# Installs the full manifest on first setup and updates it on subsequent runs.
+brew bundle --file="$DOTFILES/Brewfile"
+print 'Done. Start a new login shell with: exec zsh -l'

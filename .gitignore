@@ -1,1 +1,17 @@
+.DS_Store
+__pycache__/
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Authentication and generated application state stay on the machine.
+config/.config/gh/hosts.yml
+config/.config/zed/prompts/
 config/.config/nvim/plugin/packer_compiled.lua
+config/.config/opencode/secrets/
+config/.config/opencode/service.json
+config/.config/opencode/package.json
+config/.config/opencode/package-lock.json
+config/.config/opencode/bun.lock
+config/.config/opencode/.gitignore

@@ -1,0 +1,88 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "openai/gpt-6.1-sol",
+  "autoupdate": true,
+  "mcp": {
+    "servers": {
+      "open-computer-use": {
+        "type": "local",
+        "command": [
+          "/opt/homebrew/bin/open-computer-use",
+          "mcp"
+        ]
+      }
+    },
+    "earlybird": {
+      "type": "remote",
+      "url": "https://api.earlybird.inc/mcp",
+      "oauth": {
+        "clientId": "ed3b38dd-5205-4e28-8b05-6814e0f6e5a0",
+        "callbackPort": 50876,
+        "redirectUri": "http://127.0.0.1:50876/callback"
+      },
+      "enabled": true
+    },
+    "linear": {
+      "type": "remote",
+      "url": "https://mcp.linear.app/mcp",
+      "enabled": true
+    },
+    "supabase": {
+      "type": "remote",
+      "url": "https://mcp.supabase.com/mcp",
+      "enabled": true
+    },
+    "sanity": {
+      "type": "remote",
+      "url": "https://mcp.sanity.io",
+      "oauth": {}
+    },
+    "axiom": {
+      "type": "remote",
+      "url": "https://mcp.axiom.co/mcp",
+      "enabled": true
+    },
+    "apify": {
+      "type": "remote",
+      "url": "https://mcp.apify.com",
+      "enabled": true,
+      "oauth": {}
+    },
+    "stripe": {
+      "type": "remote",
+      "url": "https://mcp.stripe.com",
+      "enabled": true,
+      "oauth": {}
+    },
+    "posthog": {
+      "type": "remote",
+      "url": "https://mcp.posthog.com/mcp",
+      "enabled": true,
+      "oauth": {}
+    },
+    "google-workspace": {
+      "type": "remote",
+      "url": "http://localhost:8000/mcp",
+      "enabled": true,
+      "oauth": {}
+    },
+    "resend": {
+      "type": "remote",
+      "url": "https://mcp.resend.com",
+      "enabled": true
+    },
+    "vercel": {
+      "type": "remote",
+      "url": "https://mcp.vercel.com",
+      "enabled": true,
+      "oauth": {}
+    },
+    "cloudflare": {
+      "type": "remote",
+      "url": "https://mcp.cloudflare.com/mcp"
+    }
+  },
+  "plugins": [
+    "@ex-machina/opencode-anthropic-auth@2.0.0-next.6"
+  ]
+}

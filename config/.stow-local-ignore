@@ -1,0 +1,9 @@
+# Shared by direct `stow config` and the installer's backup preflight.
+# Keep regexes compatible with Perl (Stow) and Python (preflight).
+(^|/)(\.git|node_modules|__pycache__|prompts|secrets)(/.*)?
+(^|/)(\.gitignore|\.stow-local-ignore|\.stowrc|\.DS_Store|.*\.pyc)
+(^|/)\.env(\..*)?
+(^|/)\.config/gh/hosts\.yml
+(^|/)\.config/opencode/(service\.json|package(-lock)?\.json|bun\.lock)
+(^|/)packer_compiled\.lua
+^(README|LICENSE|COPYING).*

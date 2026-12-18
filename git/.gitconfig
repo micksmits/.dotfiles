@@ -10,3 +10,5 @@
   smudge = git-lfs smudge -- %f
   process = git-lfs filter-process
   required = true
+[coderabbit]
+	machineId = cli/d7f7c5544fd6493c8ee78ccaa2d28b26

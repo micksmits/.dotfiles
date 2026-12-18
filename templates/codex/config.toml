@@ -1,0 +1,27 @@
+# Portable preferences from the live config, 2026-10-18.
+# Review and merge into ~/.codex/config.toml; this file is not automatically linked.
+# Project trust, approval rules, connectors, plugin cache paths, and app-managed
+# computer-use integration are intentionally left to Codex on the new machine.
+personality = "pragmatic"
+model = "gpt-6.1-sol"
+model_reasoning_effort = "low"
+
+[notice]
+hide_rate_limit_model_nudge = true
+
+[tui]
+theme = "ansi"
+
+[desktop]
+mac-menu-bar-enabled = false
+git-branch-prefix = ""
+followUpQueueMode = "queue"
+dock-icon-preference = "app-default"
+conversationDetailMode = "STEPS_PROSE"
+ambient-suggestions-enabled = false
+
+[desktop.open-in-target-preferences]
+global = "zed"
+
+[features]
+js_repl = false

@@ -32,11 +32,13 @@ ZSH_HIGHLIGHT_HIGHLIGHTERS=(main brackets)
 #typeset -A ZSH_HIGHLIGHT_STYLES
 #ZSH_HIGHLIGHT_STYLES[comment]='fg=242'
 
-if [[ ! ${ZIM_HOME}/init.zsh -nt ${ZDOTDIR:-${HOME}}/.zimrc ]]; then
+if [[ -r "$ZIM_HOME/zimfw.zsh" && ! ${ZIM_HOME}/init.zsh -nt ${ZDOTDIR:-${HOME}}/.zimrc ]]; then
   # Update static initialization script if it does not exist or it's outdated, before sourcing it
   source ${ZIM_HOME}/zimfw.zsh init -q
 fi
-source ${ZIM_HOME}/init.zsh
+if [[ -r "$ZIM_HOME/init.zsh" ]]; then
+  source "$ZIM_HOME/init.zsh"
+fi
 
 # Bind ^[[A/^[[B manually so up/down works both before and after zle-line-init
 bindkey '^[[A' history-substring-search-up
@@ -55,10 +57,29 @@ bindkey -M vicmd 'k' history-substring-search-up
 bindkey -M vicmd 'j' history-substring-search-down
 
 alias ls='ls -la'
+alias gs='git status'
+alias gc='git checkout'
+alias mac-mini='open "vnc://dev@mac-mini?quality=adaptive&numVirtualDisplays=0"'
+alias update-ai='brew upgrade claude claude-code opencode opencode-desktop codex chatgpt t3-code'
 
-export PATH="$PATH:$HOME/.composer/vendor/bin"
-export PATH="$PATH:/usr/local/opt/node@16/bin"
+# Keep repeated shell initialization from duplicating PATH entries.
+typeset -U path PATH
+[[ -d "$HOME/.cargo/bin" ]] && path+=("$HOME/.cargo/bin")
+[[ -d "$HOME/.local/bin" ]] && path+=("$HOME/.local/bin")
+[[ -d "$HOME/.composer/vendor/bin" ]] && path+=("$HOME/.composer/vendor/bin")
+export ANDROID_HOME="$HOME/Library/Android/sdk"
+[[ -d "$ANDROID_HOME/emulator" ]] && path+=("$ANDROID_HOME/emulator")
+[[ -d "$ANDROID_HOME/platform-tools" ]] && path+=("$ANDROID_HOME/platform-tools")
+export PATH
 
-export NVM_DIR="$HOME/.nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
-[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+prm() {
+  local head="${1:-$(git branch --show-current)}"
+  gh pr create --base main --head "$head"
+}
+
+_prm() {
+  local branches
+  branches=(${(f)"$(git branch --format='%(refname:short)' 2>/dev/null)"})
+  _describe 'branch' branches
+}
+(( $+functions[compdef] )) && compdef _prm prm
