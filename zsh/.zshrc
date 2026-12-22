@@ -56,12 +56,6 @@ bindkey '^N' history-substring-search-down
 bindkey -M vicmd 'k' history-substring-search-up
 bindkey -M vicmd 'j' history-substring-search-down
 
-alias ls='ls -la'
-alias gs='git status'
-alias gc='git checkout'
-alias mac-mini='open "vnc://dev@mac-mini?quality=adaptive&numVirtualDisplays=0"'
-alias update-ai='brew upgrade claude claude-code opencode opencode-desktop codex chatgpt t3-code'
-
 # Keep repeated shell initialization from duplicating PATH entries.
 typeset -U path PATH
 [[ -d "$HOME/.cargo/bin" ]] && path+=("$HOME/.cargo/bin")
